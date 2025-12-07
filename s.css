@@ -1,0 +1,20 @@
+.box{
+    display:inline-block;
+    width: 100vw;
+    height: 100vh;
+    background-image: url(/i/my\ imge.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+   
+}
+.box{
+    border-color: brown;
+    border-width: 1px;
+    border-style: inset;
+    border-right: 1px solid green;
+    border-left: 1px solid maroon;
+}
+.box{
+     padding: 2vw;
+} 

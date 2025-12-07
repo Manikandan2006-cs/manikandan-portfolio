@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&display=swap');
+/* Background color checks */
+@media screen and (min-width: 768px) {
+    body {
+       background: url(/video/greentext.mp4);
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    body {
+        background: url(/video/greentext.mp4);
+    }
+}
+
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Bitcount Prop Single", system-ui;
+     display:flexbox;
+}
+
+/* Background Video */
+#bg-video-place {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    max-height: 100%;
+    z-index: -2;
+}
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 90vw;
+    max-width: 1400px;
+    height: auto;
+    min-height: 80vh;
+    background-color: rgb(10, 10, 10);
+    z-index: 1;
+    position: relative;
+    top: 10vh;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 20px;
+    opacity: 0.98;
+    box-shadow: 1px 1px 7px rgba(39, 52, 44, 0.25), -1px -1px 7px rgba(255, 255, 255, 0.25);
+    padding: 20px;
+}
+
+/* Navbar */
+#nav-bar {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    padding: 10px 0;
+    justify-content: center;
+    position: absolute;
+    top: 25px;
+    left: auto;
+    right: 5%;
+}
+
+.nav {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.7);
+    transition: all 0.5s ease;
+}
+
+.nav:hover{
+    color: rgba(157, 94, 17, 0.7);
+    font-size: 1.15rem;
+    text-shadow: 2px 2px 2px rgba(157, 94, 17, 0.7);
+    border-radius: 100%;
+}
+
+/* Profile picture container */
+.profile-pic {
+    display: flex;
+    position: absolute;
+    top: 100px;
+    left: auto;
+    right: 15%;
+    border-radius: 100%;
+    opacity: 0.81;
+
+}
+
+#profile-pic {
+    border-radius: 100%;
+    opacity: 0.81;
+}
+/*content*/
+.name-role{
+    color: white;
+    position: absolute;
+    z-index: 1;
+    top: 30vh;
+    right: auto;
+    left: 10vw;
+    text-shadow: 2px 2px 0px wheat;
+    font-weight: 200;
+
+}
+.name-role>h1{
+    text-transform: uppercase;
+    position: relative;
+}
+
+
+/*midia qury*/
+@media screen and (min-width: 600px) {
+    #nav-bar {
+        gap: 25px;
+        justify-content: flex-end;
+    }
+
+    .nav {
+        font-size: 1.2rem;
+    }
+
+    #profile-pic {
+        width: 25vw;
+        height: 35vh;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    #nav-bar {
+        gap: 25px;
+        justify-content: flex-end;
+    }
+
+    .nav {
+        font-size: 1.2rem;
+    }
+
+    #profile-pic {
+        width: 25vw;
+        height: 35vh;
+        position: absolute;
+        top: 5vh;
+        left: -20vw;
+    }
+}
+@media screen and (min-width: 992px) {
+    #nav-bar{
+        gap: 30px;
+        justify-content: flex-end;
+    }.nav{
+        font-size: 1.2rem;
+    }
+      .profile-pic {
+        margin-top: 0;
+        width: auto;
+    }
+   #profile-pic{
+        width: 25vw;
+        height: 35vh;
+    }
+}
+/* ------------------------------- */
+/*   LARGE SCREEN (≥ 1200px )      */
+/* ------------------------------- */
+@media screen and (min-width: 1200px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 40px;
+    }
+    #nav-bar {
+        position: absolute;
+        top: 35px;
+        right: 30px;
+    }
+    .nav {
+        font-size: 1.3rem;
+    }
+    .profile-pic {
+        margin-top: 0;
+        width: auto;
+    }
+    #profile-pic {
+        width: 15vw;
+        height: 35vh;
+        position: absolute;
+        top: 10vh;
+        left:-10vw;
+    }
+}

@@ -1,0 +1,47 @@
+/* --- Default Styles (Mobile First: up to 767px) --- */
+
+/* Ensure the navbar starts in a reasonable mobile position */
+
+/* Hover effects remain the same regardless of size */
+.nav:hover{
+    color: rgba(157, 94, 17, 0.7);
+    rotate: 10deg;
+}
+
+/* The rest of your existing CSS (container, video, etc.) */
+*{
+    margin: 0%;
+    padding: 0%;
+}
+#bg-video-place{
+    margin: 0%;
+    padding: 0%;
+    max-width: 100%;
+    max-height: 100%;
+    z-index: -2;
+}
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+}
+.container{
+    display: flex;
+    width: 90vw;
+    height: 80vh;
+    background-color: rgb(10, 10, 10);
+    z-index: 1;
+    position: relative;
+    top: 10vh;
+    left: 5vw;
+    border-radius: 20px;
+    filter: opacity(98%);
+    box-sizing: border-box;
+    box-shadow: 1px 1px 7px rgba(39, 52, 44, 0.25) , -1px -1px 7px rgba(255, 255, 255, 0.25);
+    perspective: 1000px;
+}
+

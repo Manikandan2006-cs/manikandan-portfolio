@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="bg-video-place"  >
+        <video autoplay loop  id="bg-video">
+        <source src="/video/daimondloop.mp4" type="">
+    </video>
+    </div>
+    <section  class="container">
+    <nav>
+      <ul id="nav-bar">
+        <li>
+            <a href="" class="nav">HOME</a>
+        </li>
+        <li>
+            <a href="" class="nav">ABOUT</a>
+        </li>
+        <li>
+            <a href="" class="nav">CONTACT</a>
+        </li>
+        <li>
+            <a href="" class="nav">Project</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="profile-pic" >
+        <img src="/i/mny.png" alt="liading" id="profile-pic">
+    </div>
+    </section>
+    <section>
+       <article class="name-role">
+        <h1>manikandan</h1>
+        <h2>junior devloper</h2>
+       </article>
+    </section>
+
+       <script>
+        // Wait until the page and elements are fully loaded
+        window.onload = function() {
+            let videoElement = document.getElementById("bg-video");
+
+            if (videoElement) {
+                // Set the playback speed:
+                // 1.0 = Normal Speed
+                // 0.5 = Half Speed (slow motion)
+                // 0.25 = Quarter Speed (very slow motion)
+                videoElement.playbackRate = 9; 
+            }
+        };
+    </script>
+</body>
+</html>
